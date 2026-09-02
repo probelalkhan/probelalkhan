@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Belal Khan. Android engineer and Google Developer Expert.</title>
+  <desc id="desc">A dark technology banner with green and cyan accents, an abstract phone, and on-device AI nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d16"/>
+      <stop offset="0.58" stop-color="#0d1726"/>
+      <stop offset="1" stop-color="#08202a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ddc84"/>
+      <stop offset="1" stop-color="#35c9ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#35c9ff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#35c9ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#74e5ff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="145" r="245" fill="url(#glow)"/>
+  <path d="M0 285C235 228 379 336 611 270S944 213 1200 251V320H0Z" fill="#35c9ff" fill-opacity="0.035"/>
+
+  <rect x="70" y="47" width="58" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="70" y="105" fill="#f2f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="750" letter-spacing="1">BELAL KHAN</text>
+  <text x="72" y="142" fill="#9eafc1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="3">ANDROID ENGINEER  /  ON DEVICE AI</text>
+  <text x="72" y="181" fill="#d5e0e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Building scalable mobile systems. Making difficult ideas useful.</text>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">
+    <g>
+      <rect x="70" y="216" width="158" height="45" rx="10" fill="#111f2d" stroke="#3ddc84" stroke-opacity="0.38"/>
+      <circle cx="91" cy="238.5" r="5" fill="#3ddc84"/>
+      <text x="106" y="244" fill="#dce7ee">ANDROID GDE</text>
+    </g>
+    <g>
+      <rect x="240" y="216" width="140" height="45" rx="10" fill="#111f2d" stroke="#35c9ff" stroke-opacity="0.34"/>
+      <text x="263" y="244" fill="#dce7ee">10+ YEARS</text>
+    </g>
+    <g>
+      <rect x="392" y="216" width="164" height="45" rx="10" fill="#111f2d" stroke="#35c9ff" stroke-opacity="0.34"/>
+      <text x="413" y="244" fill="#dce7ee">118K+ BUILDERS</text>
+    </g>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="908" y="34" width="190" height="252" rx="30" fill="#0b131e" stroke="url(#accent)" stroke-width="2.5"/>
+    <rect x="925" y="55" width="156" height="207" rx="18" fill="#0e1d29" stroke="#86a3b8" stroke-opacity="0.22"/>
+    <rect x="973" y="43" width="60" height="5" rx="2.5" fill="#33485a"/>
+    <circle cx="1003" cy="274" r="5" fill="#3ddc84" fill-opacity="0.75"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M962 115L1004 91L1046 115V163L1004 187L962 163Z" stroke="#3ddc84" stroke-opacity="0.85" stroke-width="2"/>
+    <path d="M962 115L1004 139L1046 115M1004 91V139M1004 139V187" stroke="#35c9ff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <path d="M946 190C975 213 1032 216 1064 188" stroke="#35c9ff" stroke-opacity="0.38" stroke-width="1.5"/>
+  </g>
+  <g fill="#f2f7fb" stroke="#35c9ff" stroke-width="2">
+    <circle cx="962" cy="115" r="6"/>
+    <circle cx="1004" cy="91" r="6"/>
+    <circle cx="1046" cy="115" r="6"/>
+    <circle cx="1004" cy="139" r="8" fill="#3ddc84" stroke="#3ddc84"/>
+    <circle cx="962" cy="163" r="6"/>
+    <circle cx="1004" cy="187" r="6"/>
+    <circle cx="1046" cy="163" r="6"/>
+  </g>
+  <text x="1004" y="230" text-anchor="middle" fill="#8da2b4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="650" letter-spacing="2">LOCAL FIRST</text>
+</svg>
