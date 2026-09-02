@@ -1,37 +1,67 @@
-<h1 align="center">Hi 👋, I'm Belal Khan</h1>
-<h3 align="center">I'm a highly skilled Android Developer with a proven track record of delivering exceptional projects and optimizing app performance.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=probelalkhan&label=Profile%20views&color=0e75b6&style=flat" alt="probelalkhan" /> </p>
+# Belal Khan
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=probelalkhan" alt="probelalkhan" /></a> </p>
+### Android engineer building scalable mobile products and practical AI that runs on device.
 
-<p align="left"> <a href="https://twitter.com/probelalkhan" target="blank"><img src="https://img.shields.io/twitter/follow/probelalkhan?logo=twitter&style=for-the-badge" alt="probelalkhan" /></a> </p>
+Google Developer Expert for Android. Senior Android Engineer at American Express. Creator of Simplified Coding.
 
-- 📝 I regularly write articles on [https://simplifiedcoding.net](https://simplifiedcoding.net)
+[![Website](https://img.shields.io/badge/Website-simplifiedcoding.net-111827?style=for-the-badge)](https://simplifiedcoding.net/)
+[![YouTube](https://img.shields.io/badge/YouTube-Simplified_Coding-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SimplifiedCoding)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Belal_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/probelalkhan)
+[![Google Developer Expert](https://img.shields.io/badge/Google_Developer_Expert-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://me.developers.google.com/u/belalkhan)
 
-- 💬 Ask me about **Android Development**
+</div>
 
-- 📫 How to reach me **probelalkhan@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/probelalkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="probelalkhan" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/probelalkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="probelalkhan" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/probelalkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="probelalkhan" height="30" width="40" /></a>
-<a href="https://fb.com/probelalkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="probelalkhan" height="30" width="40" /></a>
-<a href="https://instagram.com/probelalkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="probelalkhan" height="30" width="40" /></a>
-<a href="https://hashnode.com/probelalkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="probelalkhan" height="30" width="40" /></a>
-<a href="https://www.youtube.com/simplifiedcoding" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="simplifiedcoding" height="30" width="40" /></a>
-</p>
+## What I do
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+I have spent more than a decade building mobile software and helping other engineers understand how it works.
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/probelalkhan"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="probelalkhan" /></a></p><br><br>
+My work sits at the intersection of **Android engineering**, **mobile architecture**, and **on-device AI**. I care about systems that are reliable in production, clear engineering decisions, and explanations that make difficult ideas useful.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=probelalkhan&show_icons=true&locale=en&layout=compact" alt="probelalkhan" /></p>
+- Build and improve Android products used at scale.
+- Explore local LLMs, on-device RAG, Gemini Nano, Gemma, LiteRT, and llama.cpp.
+- Design maintainable Kotlin systems with Jetpack Compose and modular architecture.
+- Teach practical Android and AI engineering through talks, workshops, articles, and videos.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=probelalkhan&show_icons=true&locale=en" alt="probelalkhan" /></p>
+## Selected work
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=probelalkhan&" alt="probelalkhan" /></p>
+| Project | What it demonstrates |
+| --- | --- |
+| [Netro](https://github.com/probelalkhan/netro) | A Gradle plugin that generates Retrofit APIs and Kotlin models from YAML using KotlinPoet. |
+| [Gemini Nano Workshop](https://github.com/probelalkhan/gemini-nano-workshop) | Hands-on Android examples for local generative AI with Gemini Nano and ML Kit GenAI APIs. |
+| [Mini Tales](https://github.com/probelalkhan/mini-tales) | A multi-module Android application built with Kotlin, Jetpack Compose, and modern architecture. |
+| [JetAuth](https://github.com/probelalkhan/JetAuth) | A complete authentication flow using Compose, Ktor, token refresh, Hilt, and clean architecture. |
+
+## Current focus
+
+`Android`  `Kotlin`  `Jetpack Compose`  `Kotlin Multiplatform`  `Mobile Architecture`  `Gradle`  `On-device AI`  `RAG`  `Gemma`  `Gemini Nano`
+
+I am currently exploring what happens when useful AI moves from the cloud to the phone. That includes local inference, retrieval-augmented generation, privacy, latency, memory limits, and the engineering tradeoffs required to ship these systems on Android.
+
+## Developer community
+
+Through [Simplified Coding](https://simplifiedcoding.net/), I share practical lessons from building software and experimenting with new technology.
+
+| Experience | Community impact | Product reach |
+| --- | --- | --- |
+| More than 10 years building software | More than 118K YouTube subscribers | More than 2M app downloads |
+
+I also speak and run workshops on Android, Kotlin, mobile AI, and software engineering. I serve on the Droidcon India Program Committee and contribute as a mentor, reviewer, and hackathon jury member.
+
+## Start here
+
+- [Watch practical Android and AI videos](https://www.youtube.com/@SimplifiedCoding)
+- [Read my engineering notes](https://simplifiedcoding.net/)
+- [Connect with me on LinkedIn](https://www.linkedin.com/in/probelalkhan)
+- [View my Google Developer Expert profile](https://me.developers.google.com/u/belalkhan)
+
+---
+
+<div align="center">
+
+**Build carefully. Explain clearly. Keep learning.**
+
+</div>
