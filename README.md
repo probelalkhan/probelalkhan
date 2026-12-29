@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@SimplifiedCoding"><img src="https://img.shields.io/badge/YouTube-100K%2B_subscribers-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Simplified Coding on YouTube" /></a>
+  <a href="https://play.google.com/store/apps/details?id=net.simplifiedcoding.app"><img src="https://img.shields.io/badge/Google_Play-Dev_Drills_App-01875F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Simplified Coding: Dev Drills, system design and coding practice app on Google Play" /></a>
   <a href="https://www.linkedin.com/in/probelalkhan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://probelalkhan.substack.com"><img src="https://img.shields.io/badge/Substack-Newsletter-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack newsletter" /></a>
   <a href="https://www.instagram.com/probelalkhan/"><img src="https://img.shields.io/badge/Instagram-%40probelalkhan-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -115,8 +116,8 @@ Read more engineering posts at [simplifiedcoding.net/posts](https://simplifiedco
   Free video course building an offline Android RAG app with Gemma 4, LiteRT LM, EmbeddingGemma, PDF indexing, and hybrid search.
 - **[Build an AI Agent That Forecasts: Python, Google ADK, Gemma](https://simplifiedcoding.net/courses/python-ai-agent-time-series-forecasting)**<br />
   Free hands-on course where a local Gemma model handles tool selection and a small neural network handles the math, running offline on your laptop.
-- **[Simplified Coding: System Design Practice App](https://simplifiedcoding.net/system-design-practice-app)**<br />
-  You are probably not quitting phone scrolling anytime soon, so give five minutes of it to swipeable system design, DSA, and engineering bug drills. Built with Kotlin Multiplatform and Compose Multiplatform and free on Android.
+- **[Simplified Coding: Dev Drills on Google Play](https://play.google.com/store/apps/details?id=net.simplifiedcoding.app)** (also see the [system design practice app](https://simplifiedcoding.net/system-design-practice-app) page)<br />
+  You are probably not quitting phone scrolling anytime soon, so give five minutes of it to swipeable system design, DSA, Android, Kotlin, backend, and AI bug drills. Built with Kotlin Multiplatform and Compose Multiplatform, free on Google Play with no ads or login wall.
 
 Explore [all free courses](https://simplifiedcoding.net/courses) and upcoming sessions on [Simplified Coding Events](https://simplifiedcoding.net/events).
 
@@ -142,6 +143,8 @@ I also offer 1:1 mentorship covering architecture, interviews, career growth, an
 
 <p align="center">
   <a href="https://simplifiedcoding.net/belal-khan">Belal Khan on Simplified Coding</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=net.simplifiedcoding.app">Android App (Google Play)</a>
   &nbsp;&middot;&nbsp;
   <a href="https://www.youtube.com/@SimplifiedCoding">YouTube</a>
   &nbsp;&middot;&nbsp;
